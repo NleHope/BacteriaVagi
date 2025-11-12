@@ -1,0 +1,11 @@
+Bacteria Detection Analysis
+==========================
+
+Total bacteria detected: 2843
+Image dimensions: (3000, 4096, 3)
+
+Area statistics:
+  Min: 5.0
+  Max: 1949.0
+  Mean: 103.8
+  Std: 225.2

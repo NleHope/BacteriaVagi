@@ -1,0 +1,7 @@
+.venv
+__pycache__
+CSVs
+DELFINO
+DELFINO Processed
+mlruns
+csv_bacteria_per_person
